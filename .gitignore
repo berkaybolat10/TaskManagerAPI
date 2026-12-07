@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+*.db
+grafana-backup-files/
+grafana-container-backup/
+grafana-final-backup/
+
+.pytest_cache/
