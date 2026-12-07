@@ -49,7 +49,7 @@ def after_request(response):
         }
     )
 
-    return responsedocker stop grafana
+    return response
 
 # In-memory task storage
 tasks = []
