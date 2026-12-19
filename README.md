@@ -123,9 +123,11 @@ The dashboard includes panels for:
 
 - API availability
 - Total HTTP requests
-- Total application errors
+- Total Task Manager Errors
 - HTTP requests per second
-
+- Average Response Time
+- Request Volume (Last 5 Minutes)
+  
 Prometheus interface:
 
 `http://localhost:9090`
